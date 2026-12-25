@@ -1,0 +1,52 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0a1416">
+<title>Cancunk: descarregar</title><link rel="icon" href="icone.png"><style>
+@font-face{font-family:Titulo;src:url(titulo.ttf);font-display:swap}
+@font-face{font-family:Texto;src:url(texto.otf);font-display:swap}
+@font-face{font-family:Texto;src:url(forte.otf);font-weight:700;font-display:swap}
+:root{--noite:#0a1416;--musgo:#13262a;--nevoa:#9fb9b6;--linho:#f1e6cf;--ambar:#f0a63a;--brasa:#c9661c;--linha:#2a4448}
+*{box-sizing:border-box;margin:0}
+html{background:var(--noite);color:var(--linho);font:400 1.125rem/1.5 Texto,Georgia,serif;-webkit-text-size-adjust:100%}
+body{min-height:100vh;min-height:100dvh}
+a{color:var(--ambar)}
+b{font-weight:700}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px}
+ol{list-style:none;padding:0;counter-reset:p}
+li{counter-increment:p;position:relative;padding:0 0 1.15rem 2.9rem}
+li::before{content:counter(p);position:absolute;left:0;top:.05rem;width:1.9rem;height:1.9rem;border:1.5px solid var(--ambar);border-radius:50%;color:var(--ambar);font:1rem/1.7rem Titulo,serif;text-align:center}
+li:not(:last-child)::after{content:"";position:absolute;left:.92rem;top:2.25rem;bottom:.2rem;border-left:1.5px solid var(--linha)}
+
+.capa{position:relative;height:min(62vh,150vw);background:url(capa.jpg) 66% 30%/cover}
+.capa::after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(10,20,22,.75) 62%,var(--noite))}
+.capa img{position:absolute;z-index:1;left:50%;bottom:1.1rem;width:min(74vw,21rem);height:auto;transform:translateX(-50%);filter:drop-shadow(0 6px 18px rgba(0,0,0,.7))}
+main{max-width:34rem;margin:0 auto;padding:0 1.35rem calc(2.5rem + env(safe-area-inset-bottom))}
+.sub{font:1.05rem/1.3 Titulo,serif;letter-spacing:.04em;text-align:center;color:var(--linho)}
+.lema{text-align:center;color:var(--nevoa);margin:.5rem auto 1.4rem;max-width:26rem}
+.descarrega{display:block;text-align:center;text-decoration:none;color:#1d0f03;background:linear-gradient(#ffc562,var(--ambar) 55%,#dd8726);border-radius:.9rem;padding:1.05rem 1rem;font:1.2rem/1.2 Titulo,serif;box-shadow:0 .35rem 0 #8f4a12,0 1rem 2rem rgba(240,166,58,.22)}
+.descarrega:active{transform:translateY(.2rem);box-shadow:0 .15rem 0 #8f4a12}
+.peso{text-align:center;color:var(--nevoa);font-size:1rem;margin:1rem 0 2rem}
+h2{font:1.05rem/1.3 Titulo,serif;margin-bottom:1rem}
+.nota{border-top:1px solid var(--linha);padding-top:1.1rem;color:var(--nevoa);font-size:1rem}
+.iphone{display:none;border:1.5px solid var(--ambar);border-radius:.9rem;padding:1rem 1.1rem;margin-bottom:2rem}
+.maca .iphone{display:block}.maca .so-android{display:none}
+@media (min-width:52rem){.capa{height:26rem;background-position:50% 32%}}</style></head><body>
+<div class="capa"><img src="logo.webp" alt="Cancunk" width="720" height="188"></div>
+<main>
+<h1 class="sub">Caçadores do Montado</h1>
+<p class="lema">Tilculo, o espadachim, e Jin, o alquimista, contra a noite que não passa.</p>
+<p class="iphone"><b>Este telemóvel é um iPhone.</b> O jogo está feito para Android: abre esta página num telemóvel ou tablet Android.</p>
+<div class="so-android">
+<a class="descarrega" href="https://github.com/eonestgeral-ux/cancunk/releases/latest/download/Cancunk.apk" download>Descarregar o jogo</a>
+<p class="peso">147 MB, para Android 7.0 ou mais recente. Joga-se sem Internet.</p>
+<h2>Como instalar</h2>
+<ol>
+<li>Toca em <b>Descarregar o jogo</b>. Se o navegador avisar, escolhe <b>Transferir mesmo assim</b> ou <b>Manter</b>.</li>
+<li>Quando acabar, abre o ficheiro <b>Cancunk.apk</b> na notificação ou na pasta Transferências.</li>
+<li>Se o telemóvel pedir, entra em <b>Definições</b>, liga <b>Permitir desta fonte</b>, volta atrás e toca em <b>Instalar</b>.</li>
+<li>Se aparecer o Play Protect, toca em <b>Mais detalhes</b> e em <b>Instalar mesmo assim</b>.</li>
+</ol>
+<p class="nota">Os avisos aparecem porque o jogo não vem da Play Store. A única autorização que pede é a de vibrar.</p>
+</div>
+</main>
+<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.body.className='maca'</script>
+</body></html>
